@@ -18,7 +18,7 @@ jobs:
         build-essential cmake ninja-build pkg-config libgl-dev qt6-base-dev qt6-tools-dev
         qt6-tools-dev-tools qt6-qpa-plugins libzip-dev libpugixml-dev libsqlite3-dev
         libhunspell-dev hunspell-en-us libseccomp-dev nlohmann-json3-dev
-        fonts-crosextra-carlito fonts-ubuntu bubblewrap zip unzip poppler-utils xvfb xauth
+        fonts-crosextra-carlito fonts-ubuntu fonts-noto-cjk bubblewrap zip unzip poppler-utils xvfb xauth
         libasound2 libnss3 libgbm1 libgtk-3-0
       node-version: "20.20.2"
       build: |
